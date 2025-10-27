@@ -4,6 +4,7 @@
 I believe technology has the power to inspire change — and I’m here to explore, innovate, and build solutions that matter. 
 
 🚀 About Me  
+
 🎓 Pursuing my B.E. in *ARTIFICAL INTELLIGENCE AND DATA SCIENC*, passionate about transforming data into meaningful insights and intelligent solutions
 My curiosity for technology drives me to explore how *AI and data* can solve real-world problems and make life smarter, faster, and more efficient.  
 I believe technology has the power to inspire change — and I’m here to explore, innovate, and build solutions that matter.💡  
